@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudNotes - Smart Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <span class="logo">✎</span>
+            <div>
+                <h1>CloudNotes</h1>
+                <p>Your thoughts, safely stored in cloud.</p>
+            </div>
+        </div>
+        <span class="cloud-status" id="status">● Connecting...</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Your Notes</h2>
+            <p>Write, save and access your notes anywhere.</p>
+        </section>
+
+        <section class="editor">
+            <h3>Create a New Note</h3>
+
+            <input
+                type="text"
+                id="noteTitle"
+                placeholder="Enter note title"
+                maxlength="100"
+            >
+
+            <textarea
+                id="noteContent"
+                placeholder="Write your note here..."
+                maxlength="5000"
+            ></textarea>
+
+            <button id="saveBtn" onclick="saveNote()">
+                + Save Note
+            </button>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="notes-section">
+            <div class="notes-heading">
+                <h2>All Notes</h2>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search notes..."
+                >
+            </div>
+
+            <div id="notesContainer" class="notes-grid">
+                <p>Loading notes...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CloudNotes © 2026 | Powered by AWS Cloud</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
